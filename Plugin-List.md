@@ -23,10 +23,10 @@ Settings:
 
 Export videos and GIFs of your graphs based on simulations or sliders.
 
-First capture frames in the graph:
-- one at a time
+You can capture frames in the graph:
+- one at a time based on button press
 - based on a slider (be careful not to set the step too small. Thousands of frames can cause memory issues)
-- based on a simulation (set the "while" content to something like `a < 10`, which captures frames while the variable `a` is less than 10)
+- once for every simulation step (set the "while" content to something like `a < 10`, which captures frames while the variable `a` is less than 10)
 
 Export the frames:
 - This can be slow, so be patient
@@ -44,7 +44,7 @@ In the Ctrl+F Menu, this plugin adds a "replace all" button to let you easily re
 
 ## Right Click Tray
 
-Lets you open the expression menu ("style circle") with a right click instead of a long left-click.
+A small quality of life patch that allows you to right click the settings bubble (style circle) in Desmos to open the settings tray (expression menu) instead of having to make a long-hold left click.
 
 ## Wolfram to Desmos
 
