@@ -84,4 +84,4 @@ In this section, we will create a plugin, which will simply change the displayed
    - `git push`
 5. For an actual plugin, you would do some more testing and eventually open a pull request on the repository.
 
-I follow [gitmoji.dev](https://gitmoji.dev/) for commit emoji to add a bit of fun to committing (and of course it groups similar commits together, making it easier to understand what they do).
+I follow [gitmoji.dev](https://gitmoji.dev/) for commit emoji to add a bit of fun to committing (and of course it groups similar commits together, making it easier to understand what they do). There's even a VS code extension for it (vtrois.gitmoji-vscode).
