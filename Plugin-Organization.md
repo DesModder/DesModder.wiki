@@ -33,6 +33,16 @@ The ID of a plugin should stay the same after it is first published to keep trac
 
 The name should be human-readable and can change, if needed, for clarity.
 
+## Description
+
+Descriptions should complete the sentence "When installed, this plugin ..."
+
+- first letter should be capitalized, and the description should end in a period. 
+
+For example,
+
+(When installed, Video Creator) Lets you export videos and GIFs of your graphs based on simulations or sliders.
+
 ## `onEnable` and `onDisable`
 
 Each plugin consists of an `onEnable` and `onDisable` hook. The `onDisable` function is only called when the plugin was enabled but the user taps the toggle to switch it to disabled.
