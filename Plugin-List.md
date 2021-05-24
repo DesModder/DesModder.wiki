@@ -36,7 +36,7 @@ Export the frames:
 
 Press Ctrl+Q to duplicate the currently-selected expression.
 
-This only works for regular expressions, not for items like notes, tables, folders, images, and simulations. (See [#124](https://github.com/DesModder/DesModder/issues/124))
+This only works for normal expressions, not items like notes, tables, folders, images, and simulations. (See [#124](https://github.com/DesModder/DesModder/issues/124))
 
 ## Find and Replace
 
