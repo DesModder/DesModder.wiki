@@ -1,3 +1,9 @@
 # DesModder Wiki
 
-This is the future home for all documentation about how to use DesModder, from installation to advanced usage and creating your own plugins.
+This is the home for documentation about how to use DesModder, from installation to advanced usage and creating your own plugins.
+
+Table of Contents:
+
+- [Installation](https://github.com/DesModder/DesModder/wiki/Installation)
+- [Development](https://github.com/DesModder/DesModder/wiki/Development)
+- [Plugin Organization](https://github.com/DesModder/DesModder/wiki/Plugin-Organization)
