@@ -1,4 +1,4 @@
-- [Home](https://github.com/jared-hughes/DesModder/wiki)
-- [Installation](https://github.com/jared-hughes/DesModder/wiki/Installation)
-- [Development](https://github.com/jared-hughes/DesModder/wiki/Development)
-- [Plugin Organization](https://github.com/jared-hughes/DesModder/wiki/General-Organization)
+- [Home](https://github.com/DesModder/DesModder/wiki)
+- [Installation](https://github.com/DesModder/DesModder/wiki/Installation)
+- [Development](https://github.com/DesModder/DesModder/wiki/Development)
+- [Plugin Organization](https://github.com/DesModder/DesModder/wiki/Plugin-Organization)
