@@ -8,3 +8,4 @@ Table of Contents:
 - [Plugin List](https://github.com/DesModder/DesModder/wiki/Plugin-List)
 - [Development](https://github.com/DesModder/DesModder/wiki/Development)
 - [Plugin Organization](https://github.com/DesModder/DesModder/wiki/Plugin-Organization)
+- [Boundary with Desmos](https://github.com/DesModder/DesModder/wiki/Boundary-with-Desmos)
