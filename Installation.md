@@ -1,4 +1,4 @@
-You can install the stable version of DesModder directly from the [Chrome Web Store](https://chrome.google.com/webstore/detail/desmodder-for-desmos/eclmfdfimjhkmjglgdldedokjaemjfjp). DesModder is currently only supported for Google Chrome and related browsers such as Opera, Brave, Vivaldi, or Chromium (note that Video Creator does not work in Opera GX).
+You can install the stable version of DesModder directly from the [Chrome Web Store](https://chrome.google.com/webstore/detail/desmodder-for-desmos/eclmfdfimjhkmjglgdldedokjaemjfjp). DesModder is currently only supported for Google Chrome and related browsers such as Opera, Brave, Vivaldi, or Chromium.
 
 The extension updates every few weeks (see [DesModder releases page](https://github.com/DesModder/DesModder/releases) for a history).
 
