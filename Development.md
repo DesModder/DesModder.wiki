@@ -2,7 +2,7 @@
 
 1. Remove the existing extension to avoid conflict. If you plan to be editing DesModder, I suggest opening a [separate Chrome profile](https://support.google.com/chrome/answer/2364824) so that you still have the stable extension in your main profile when you need it.
 2. Make sure you have `git` and `npm` installed.
-3. Run `git clone https://github.com/jared-hughes/DesModder` to download the latest commit
+3. Run `git clone https://github.com/DesModder/DesModder` to download the latest commit
 4. Navigate to the directory, then run `npm install` to install dependencies
 5. Run `npm run build` to build.
 6. Load the unpacked extension in the `dist/` folder through the directions at https://developer.chrome.com/docs/extensions/mv2/getstarted/#manifest (see "load unpacked")
@@ -76,7 +76,7 @@ In this section, we will create a plugin, which will simply change the displayed
      enabledByDefault: false,
    } as const;
    ```
-3. Load the plugin: In `src/plugins.ts`, add `import changeUsername from "plugins/change-username/index"` near the top and `[changeUsername.id]: changeUsername,` in `_plugins` near the bottom of the file.
+3. Load the plugin: In `src/plugins/index.ts`, add `import changeUsername from "plugins/change-username/index"` near the top and `[changeUsername.id]: changeUsername,` in `_plugins` near the bottom of the file.
    - after reloading the extension (assuming you're running `npm run dev`), a new plugin should appear in the list in [desmos.com/calculator](https://desmos.com/calculator).
 4. Commit the changes to your fork
    - `git add .`
