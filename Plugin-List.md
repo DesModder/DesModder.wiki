@@ -49,7 +49,3 @@ A small quality of life patch that allows you to right click the settings bubble
 ## Wolfram to Desmos
 
 Lets you paste ASCIIMath (such as the results of Wolfram Alpha queries) into Desmos. This automatically matches up parentheses and brackets so they look right, and changes infix notation like `x mod 2` into Desmos's `mod(x, 2)`.
-
-## More plugin ideas
-
-There's a long list of plugin ideas at https://github.com/DesModder/DesModder/labels/plugin-request.
