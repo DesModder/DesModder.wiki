@@ -1,5 +1,6 @@
 - [Home](https://github.com/DesModder/DesModder/wiki)
 - [Overrides](https://github.com/DesModder/DesModder/wiki/Overrides)
+- [Initialization Process](https://github.com/DesModder/DesModder/wiki/Initialization-Process)
 
 Old?:
 - [Installation](https://github.com/DesModder/DesModder/wiki/Installation)
