@@ -12,7 +12,7 @@ Then DesModder scripts run:
 
     b. obtains the URL of `calculator_desktop-[hash].js` and inserts this content into the page via a script element
 
-    c. Once the main JS loads, it calls `runCalculator`, which runs approximately the same script as the original script element (which threw the error for missing `window.require`). But `calculator_desktop-[hash].js` is now loaded, so this doesn't throw an error. Additionally, `ALMOND_OVERRIDES` are defined, so DesModder can modify module definitions
+    c. Once the main JS loads, it calls `runCalculator`, which runs approximately the same script as the original script element. But `calculator_desktop-[hash].js` is now loaded, so this doesn't throw an error. Additionally, `ALMOND_OVERRIDES` are defined, so DesModder can modify module definitions
 
     d. Send the message `get-script-url` to the content script, which sends back the extension-prefixed url that points to `script.js`. This is then inserted as a script element, so `script.js` runs.
 
