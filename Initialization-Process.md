@@ -17,3 +17,7 @@ Then DesModder scripts run:
     d. Send the message `get-script-url` to the content script, which sends back the extension-prefixed url that points to `script.js`. This is then inserted as a script element, so `script.js` runs.
 
 4. `script.js` (compiled from `src/script.ts`) initializes model-view-controller of the main UI. This initializes plugins based on the user-saved config options
+
+Some more detail about the module overrides. These are all defined in `src/preload/moduleOverrides` as babel transforms. Certain modules are edited and re-eval'd to change their behavior. Most of this is simple stuff like adding an extra child in a `DCGView.createElement` call (this is analagous to `React.createElement`). One unique module override is the override for `text/worker_src_underlying`, defined in `src/preload/moduleOverrides/text__worker_src_underlying.ts`. This applies a similar set of module overrides on the web worker code (`src/preload/workerOverrides`). It also appends the value of the string `worker.dsm_workerAppend`, which is compiled from `src/worker/append.ts`.
+
+Read more about module overrides at [Overrides](https://github.com/DesModder/DesModder/wiki/Overrides)
