@@ -1,6 +1,6 @@
 I use <http://github.com/jared-hughes/demin> to break each module of the bundled JS into its own file. So that tells you how to find the module names.
 
-The following provides a good example of the workflow. Look through https://github.com/jamiebuilds/babel-handbook/blob/master/translations/en/plugin-handbook.md if you want a primer on how Babel works.
+The following provides a good example of the workflow. Look through [the Babel Plugin Handbook](https://github.com/jamiebuilds/babel-handbook/blob/master/translations/en/plugin-handbook.md) if you want a primer on how Babel works.
 
 Each module overridden is listed in `src/preload/moduleOverrides` (for the main thread overrides) or `src/preload/workerOverrides` (for overrides in the worker).
 
